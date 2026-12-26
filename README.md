@@ -116,6 +116,7 @@ Language badges used in the tables are listed in [badges.md](badges.md).
 | [BetterTTV](https://betterttv.com) | Third-party emotes and chat/UI improvements | 🟢 Active |
 | [FrankerFaceZ](https://www.frankerfacez.com) | Third-party emotes, badges and heavy chat customization | 🟢 Active |
 | [7TV](https://7tv.app) | Third-party emotes, paints and cosmetics | 🟢 Active |
+| [Twitch Alternate Player](https://github.com/Allrounder687/Twitch-Alternate-Player) | MIT-licensed TypeScript Chrome/Edge extension with four-stream multiview, keyboard audio focus, 7TV/BTTV/FFZ chat emotes and per-channel settings. Manual installation from GitHub releases. | 🟢 Active |
 | [TTV LOL PRO](https://github.com/younesaassila/ttv-lol-pro) | Removes most livestream ads by using proxies. Available for [Chrome](https://chrome.google.com/webstore/detail/ttv-lol-pro/bpaoeijjlplfjbagceilcgbkcdjbomjd) and [Firefox](https://addons.mozilla.org/addon/ttv-lol-pro/). Does not remove banner or VOD ads. | 🟢 Maintained ⛔ Routes requests through third-party proxies; has mixed user reviews |
 | [TwitchAdSolutions (ryanbr fork)](https://github.com/ryanbr/TwitchAdSolutions) | Maintained fork of the original TwitchAdSolutions. Ad-blocking scripts (vaft, video-swap-new) for uBlock Origin or userscript managers, with runtime `localStorage` options and a guide to other solutions. Userscript versions are recommended over uBlock Origin. The [original repo](https://github.com/pixeltris/TwitchAdSolutions) by pixeltris was archived on Mar 5, 2026. | 🟢 Active |
 
