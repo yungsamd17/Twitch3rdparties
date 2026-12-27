@@ -7,7 +7,7 @@ Keywords: Twitch third-party client, Twitch Android client, Twitch iOS client, T
 ## Main list
 
 - [README](https://github.com/yungsamd17/Twitch3rdparties/blob/main/README.md): the full list, grouped by platform, with a status legend (🟢 active, 🔵 beta/early, 🟠 slow or on hiatus, 🔴 discontinued, ⛔ warning for ToS, privacy, or malware risk).
-- [Mobile: Android clients and mods](https://github.com/yungsamd17/Twitch3rdparties#android-clients--mods): Xtra, Frosty, DankChat, Twire, Chatsen, TwiX, and discontinued mods.
+- [Mobile: Android clients and mods](https://github.com/yungsamd17/Twitch3rdparties#android-clients--mods): Xtra, ThystTV, Frosty, DankChat, Twire, Chatsen, TwiX, and discontinued mods.
 - [Morphe patch sources for Android](https://github.com/yungsamd17/Twitch3rdparties#morphe-patch-sources-android): Lurk, ryykitty/twitch-patched, hoomans-morphe-patches, kizu-morphe-patches, with the supported Twitch version for each.
 - [iOS clients and mods](https://github.com/yungsamd17/Twitch3rdparties#ios-clients--mods): Frosty, Kulve, Chatsen.
 - [Desktop clients](https://github.com/yungsamd17/Twitch3rdparties#third-party-clients): Chatterino, Chatterino7TV, Chatty, Streamlink Twitch GUI, Kulve for macOS.
