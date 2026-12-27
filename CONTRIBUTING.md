@@ -78,10 +78,14 @@ Every entry needs these columns:
 ## Choosing a status
 
 - Check the project's recent commits and releases yourself. Do not copy a status from an older list or from a README.
-- Do not add version numbers or last-push dates to entries. They go out of date on every release, so the list would need constant edits.
+- Avoid version numbers and last-push dates in entries where they would go stale on every release. Exceptions: a pinned supported Twitch version for patch sources, and a date that is the reason for a status (for example development ceasing or a long inactivity gap). Keep those short and check them when auditing.
 - Describe the state with the symbol and, where it helps, a short qualifier such as "stable releases are outdated, use the dev build".
 - If a project is still developed but its stable release is old, say so in the status note.
 - If you are not sure, use 🟠 and say what you could not confirm.
+
+## Discontinued projects
+
+Archived, discontinued, and long-inactive projects go in [DISCONTINUED.md](DISCONTINUED.md), with a 🔴 row in the README pointing to the details there. An entry qualifies for DISCONTINUED.md if it is archived, if its last commit or release is about six years old or more, if it has been abandoned with no progress for years, or if it is pinned to an old Twitch version that is no longer usable as a current client. State the last activity and a current alternative where one exists. A project that was once widely used can stay listed as 🔴 even though new little-used projects are not added.
 
 ## Warnings (⛔)
 

@@ -2,7 +2,7 @@
 
 Projects that are archived, discontinued, or have had no meaningful development for a long time. They are kept here for reference, so people can see what existed, where it stopped, and what to use instead.
 
-An entry qualifies here if it is archived, if its last commit or release is about six years old or more, or if it has been abandoned with no progress for years. Check the project's repository for the latest activity before adding or changing an entry.
+An entry qualifies here if it is archived, if its last commit or release is about six years old or more, if it has been abandoned with no progress for years, or if it is pinned to an old Twitch version that is no longer usable as a current client (see bttv-android). Check the project's repository for the latest activity before adding or changing an entry.
 
 Dates below are from the pages checked for this list. Where a date could not be confirmed, the entry says so. For active projects, see the main [README](README.md).
 
@@ -19,15 +19,15 @@ Dates below are from the pages checked for this list. Where a date could not be 
 - **Type:** Original open-source, ad-free Twitch player for Android
 - **Where:** [SebastianRask/Pocket-Plays-for-Twitch](https://github.com/SebastianRask/Pocket-Plays-for-Twitch). The app was listed on Google Play. Check the current listing before relying on it.
 - **State:** No longer developed by its original author. The project was forked into [Twire](https://github.com/twireapp/Twire), which is still maintained. No archive notice was found, and the repository is still public.
-- **Last activity:** Last commit seen Aug 27, 2018. The newest open issue was opened Jul 2022 and has no reply in the pages checked.
+- **Last activity:** Last commit Jun 21, 2020. The newest open issue was opened Jul 2022 and has no reply in the pages checked.
 - **Alternatives:** [Twire](https://github.com/twireapp/Twire)
 
 ## ReVanced Twitch patches
 
 - **Type:** ReVanced patches for the official Twitch app, including ad blocking
-- **Where:** [ReVanced/revanced-patches](https://github.com/ReVanced/revanced-patches) (project site: [revanced.app](https://revanced.app/))
-- **State:** The main ReVanced patch repository is still active, but Twitch builds stopped at older versions. The Twitch patches were pinned to Twitch 14.x, and the latest Twitch build I found in ReVanced builds was 16.9.1. Current Twitch versions are not supported. Morphe is now the active successor for patching Twitch.
-- **Last activity:** The main ReVanced repository was last released Mar 18, 2026. The most recent Twitch-specific change I found was an `auto-claim-channel-points` patch added around late 2023. The exact date could not be confirmed.
+- **Where:** Development moved to [GitLab](https://gitlab.com/revanced/revanced-patches) after the GitHub repository was DMCA-blocked in Mar 2026 (project site: [revanced.app](https://revanced.app/))
+- **State:** ReVanced itself continues on GitLab, but its Twitch patches are not a current option here: older builds were pinned to Twitch 14.x/16.9.1, and support for current Twitch versions could not be confirmed. Morphe is the active successor for patching Twitch in this list.
+- **Last activity:** Twitch-related activity continued until about Sep 2025. The GitHub repository was DMCA-blocked in Mar 2026 and development moved to GitLab.
 - **Alternatives:** [Morphe patch sources](README.md#morphe-patch-sources-android)
 
 ## frosty-swiftui
@@ -50,6 +50,6 @@ Dates below are from the pages checked for this list. Where a date could not be 
 
 - **Type:** Privacy-respecting Twitch front-end with a Go backend
 - **Where:** [SafeTwitch/safetwitch on Codeberg](https://codeberg.org/SafeTwitch/safetwitch). The backend is at [SafeTwitch/safetwitch-backend](https://codeberg.org/SafeTwitch/safetwitch-backend).
-- **State:** The frontend repository was archived on Dec 24, 2025. It is read-only. The reason was not stated in the pages checked.
-- **Last activity:** Last release v2.4.4 on Feb 19, 2024. A later tag v2.4.5 exists, but its date could not be confirmed. The backend's last commit was Feb 6, 2024.
+- **State:** The frontend repository was archived on Dec 24, 2025. It is read-only. The reason was not stated in the pages checked. The backend repository is not archived.
+- **Last activity:** Frontend commits continued until Sep 30, 2025, before archiving on Dec 24, 2025. Last confirmed release was v2.4.4 on Feb 19, 2024 (a later v2.4.5 tag exists, date unconfirmed).
 - **Alternatives:** None listed. Check the repository for any notice about successors.
