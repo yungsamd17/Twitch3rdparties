@@ -135,7 +135,7 @@ Open an issue with the [Update an entry](https://github.com/yungsamd17/Twitch3rd
 
 - Use the badges already in [badges.md](badges.md).
 - If a language is missing, add its badge to `badges.md` using the format described there, then use it in your entry.
-- For closed-source software, use the Closed Source badge from `badges.md` instead of a language badge. Copy its snippet exactly; it embeds a custom lock icon.
+- For closed-source software, use the Closed Source badge from `badges.md` instead of a language badge. Copy its snippet exactly; the badge image lives in `assets/closed-source.svg`.
 
 ## Opening an issue
 
