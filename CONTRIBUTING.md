@@ -103,6 +103,29 @@ Archived, discontinued, and long-inactive projects go in [DISCONTINUED.md](DISCO
 6. Disclose any ToS-relevant automation and any manual-only installation in both the entry and the pull request description.
 7. Use a short title such as `Add <Name>`, `Update status: <Name>`, or `Add warning: <Name>`.
 8. Keep the wording neutral and factual.
+9. Always update [llms.txt](llms.txt) in the same change whenever the list or the submission policy changes, so agents and other tools reading it do not get stale entries or rules.
+
+## Commit messages
+
+This is a suggestion, not a strict rule. A clear message in any format is fine, and a pull request will not be rejected just for not following it exactly.
+
+If you want a format to copy, this repository generally uses [Conventional Commits](https://www.conventionalcommits.org/):
+
+```text
+type(scope): short summary
+```
+
+Common types and scopes here:
+
+| Example | Use for |
+| ------- | ------- |
+| `docs(list): add ThystTV Android client` | Adding, removing, or updating entries in the list |
+| `docs(list): update status of SmartTwitchTV` | Status changes and audit fixes |
+| `docs(policy): ban self-promo submissions, require adoption evidence` | Submission policy and contributing guide changes |
+| `docs(discoverability): add llms.txt and README keywords` | `llms.txt`, README intro, and search or agent discoverability |
+| `docs(discontinued): correct ReVanced entry` | `DISCONTINUED.md` changes |
+
+Keep the summary short, lowercase, and in the imperative where it reads naturally, for example `add`, `update`, `remove`, or `correct`. Add a longer body only when the reason is not obvious from the diff.
 
 ## Removing entries
 
