@@ -1,0 +1,35 @@
+# Twitch3rdparties
+
+> A curated, non-exhaustive encyclopedia of third-party Twitch clients, mods, patches, browser extensions, ad blockers, and tools for Android, iOS, desktop, TV, and web. Each entry has a development status and warnings where relevant. This is an unofficial community list, not affiliated with Twitch or Amazon.
+
+Keywords: Twitch third-party client, Twitch Android client, Twitch iOS client, Twitch desktop chat client, Twitch TV client, Twitch browser extension, Twitch ad blocker, 7TV, BetterTTV, FrankerFaceZ, Morphe Twitch patches, Chatterino, Streamlink, Twitch VOD downloader, channel points auto claimer, Twitch drops miner.
+
+## Main list
+
+- [README](https://github.com/yungsamd17/Twitch3rdparties/blob/main/README.md): the full list, grouped by platform, with a status legend (🟢 active, 🔵 beta/early, 🟠 slow or on hiatus, 🔴 discontinued, ⛔ warning for ToS, privacy, or malware risk).
+- [Mobile: Android clients and mods](https://github.com/yungsamd17/Twitch3rdparties#android-clients--mods): Xtra, Frosty, DankChat, Twire, Chatsen, TwiX, and discontinued mods.
+- [Morphe patch sources for Android](https://github.com/yungsamd17/Twitch3rdparties#morphe-patch-sources-android): Lurk, ryykitty/twitch-patched, hoomans-morphe-patches, kizu-morphe-patches, with the supported Twitch version for each.
+- [iOS clients and mods](https://github.com/yungsamd17/Twitch3rdparties#ios-clients--mods): Frosty, Kulve, Chatsen.
+- [Desktop clients](https://github.com/yungsamd17/Twitch3rdparties#third-party-clients): Chatterino, Chatterino7TV, Chatty, Streamlink Twitch GUI, Kulve for macOS.
+- [TV clients](https://github.com/yungsamd17/Twitch3rdparties#tv-clients): SmartTwitchTV, S0undTV, Morphe Android TV patches.
+- [Web front-ends](https://github.com/yungsamd17/Twitch3rdparties#web-front-ends): discontinued privacy front-ends Twineo and SafeTwitch.
+- [Browser extensions and ad blockers](https://github.com/yungsamd17/Twitch3rdparties#browser-extensions--ad-blockers): BetterTTV, FrankerFaceZ, 7TV (new 1.x extension; old 3.x is legacy), TTV LOL PRO, TwitchAdSolutions, AdGuard Extra, Previews, Twitch Channel Point Auto Claimer.
+- [Other tools](https://github.com/yungsamd17/Twitch3rdparties#other-tools): Streamlink, TwitchDownloader, twitch-dl, Twitch Drops Miner, Ganymede.
+- [Related lists](https://github.com/yungsamd17/Twitch3rdparties#related-lists): awesome-twitch, awesome-twitch-stuff.
+
+## Discontinued projects
+
+- [DISCONTINUED.md](https://github.com/yungsamd17/Twitch3rdparties/blob/main/DISCONTINUED.md): archived, abandoned, or version-pinned projects kept for reference, with last activity and current alternatives. Includes bttv-android, Pocket Plays, ReVanced Twitch patches, frosty-swiftui, Twineo, and SafeTwitch.
+
+## Submission policy
+
+- [CONTRIBUTING.md](https://github.com/yungsamd17/Twitch3rdparties/blob/main/CONTRIBUTING.md): how to add or update an entry.
+- This is a curated list, not advertising. No self-promotion: authors and maintainers cannot submit their own project. New entries need evidence of real adoption by independent users.
+- ToS-relevant automation (channel-points or drops auto-claiming, ad blocking, automated viewing, proxies) and manual-only installation must be disclosed in the entry itself, with a ⛔ warning where there is real account or ToS risk.
+
+## Notes for agents
+
+- Statuses change quickly. Check the linked project repository or store page for current activity before recommending an entry.
+- Patched official-app mods are pinned to specific Twitch versions; always use the exact version a patch source lists.
+- Ad-blocking workarounds can break at any time because Twitch stitches many live ads server-side.
+- Using third-party clients, mods, or ad blockers may violate Twitch's Terms of Service.

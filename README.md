@@ -1,6 +1,8 @@
 # Twitch Client Encyclopedia
 
-A non-exhaustive collection of third-party clients, mods and tools for Twitch.
+A non-exhaustive collection of third-party Twitch clients, mods, patches, browser extensions, ad blockers and tools for Android, iOS, desktop, TV and web, with development status and ToS/privacy warnings for each entry.
+
+Looking for a Twitch Android or iOS client, a desktop chat client like Chatterino, a Morphe patch source, a 7TV/BetterTTV/FrankerFaceZ extension, or a Twitch ad blocker? Start with the sections below. Agents and scrapers: see [llms.txt](llms.txt).
 
 Modeled after [Discord3rdparties](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties).
 
