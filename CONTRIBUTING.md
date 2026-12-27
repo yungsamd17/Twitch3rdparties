@@ -62,7 +62,7 @@ Every entry needs these columns:
 | ----- | ------------- |
 | Name | The project name, linked to its repository or store page |
 | Features | One or two short sentences about what it does. Keep it neutral; no marketing wording. |
-| Language(s) | The language badges from [badges.md](badges.md). Use `[Closed source]` for closed-source software. |
+| Language(s) | The language badges from [badges.md](badges.md). Use the Closed Source badge from [badges.md](badges.md) for closed-source software. |
 | Development Status | One status symbol from the legend below, plus a short note if needed |
 
 ## Status legend
@@ -135,6 +135,7 @@ Open an issue with the [Update an entry](https://github.com/yungsamd17/Twitch3rd
 
 - Use the badges already in [badges.md](badges.md).
 - If a language is missing, add its badge to `badges.md` using the format described there, then use it in your entry.
+- For closed-source software, use the Closed Source badge from `badges.md` instead of a language badge. Copy its snippet exactly; it embeds a custom lock icon.
 
 ## Opening an issue
 

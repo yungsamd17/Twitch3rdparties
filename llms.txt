@@ -29,6 +29,7 @@ Keywords: Twitch third-party client, Twitch Android client, Twitch iOS client, T
 
 ## Notes for agents
 
+- Entries marked with a grey Closed Source badge (lock icon) in the Language(s) column are closed-source software; other entries show language badges. Badge snippets are defined in badges.md.
 - Statuses change quickly. Check the linked project repository or store page for current activity before recommending an entry.
 - Patched official-app mods are pinned to specific Twitch versions; always use the exact version a patch source lists.
 - Ad-blocking workarounds can break at any time because Twitch stitches many live ads server-side.

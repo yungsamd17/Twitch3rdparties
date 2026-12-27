@@ -19,6 +19,7 @@ Badges used in the **Language(s)** column of the README tables. They use [shield
 | Go | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white) |
 | Rust | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white) |
 | Vue.js | ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white) |
+| Closed Source | ![Closed Source](https://img.shields.io/badge/-Closed%20Source-555555?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTcgMTFWOGE1IDUgMCAwIDEgMTAgMHYzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi40Ii8%2BPHJlY3QgeD0iNSIgeT0iMTEiIHdpZHRoPSIxNCIgaGVpZ2h0PSI5IiByeD0iMiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTUiIHI9IjEuNyIgZmlsbD0iIzU1NSIvPjxyZWN0IHg9IjExLjIiIHk9IjE1IiB3aWR0aD0iMS42IiBoZWlnaHQ9IjMiIGZpbGw9IiM1NTUiLz48L3N2Zz4=) |
 
 ## Markdown snippets
 
@@ -40,6 +41,7 @@ Copy the snippet for a language into the table cell, separated by a space when a
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![Closed Source](https://img.shields.io/badge/-Closed%20Source-555555?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTcgMTFWOGE1IDUgMCAwIDEgMTAgMHYzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi40Ii8%2BPHJlY3QgeD0iNSIgeT0iMTEiIHdpZHRoPSIxNCIgaGVpZ2h0PSI5IiByeD0iMiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTUiIHI9IjEuNyIgZmlsbD0iIzU1NSIvPjxyZWN0IHg9IjExLjIiIHk9IjE1IiB3aWR0aD0iMS42IiBoZWlnaHQ9IjMiIGZpbGw9IiM1NTUiLz48L3N2Zz4=)
 ```
 
 ## Adding a new language
@@ -53,3 +55,13 @@ Copy the snippet for a language into the table cell, separated by a space when a
 ```
 
 Use `logoColor=black` on light backgrounds such as JavaScript's yellow.
+
+## Closed Source badge
+
+Use the Closed Source badge in the Language(s) column for closed-source software instead of a language badge:
+
+```markdown
+![Closed Source](https://img.shields.io/badge/-Closed%20Source-555555?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTcgMTFWOGE1IDUgMCAwIDEgMTAgMHYzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi40Ii8%2BPHJlY3QgeD0iNSIgeT0iMTEiIHdpZHRoPSIxNCIgaGVpZ2h0PSI5IiByeD0iMiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTUiIHI9IjEuNyIgZmlsbD0iIzU1NSIvPjxyZWN0IHg9IjExLjIiIHk9IjE1IiB3aWR0aD0iMS42IiBoZWlnaHQ9IjMiIGZpbGw9IiM1NTUiLz48L3N2Zz4=)
+```
+
+Simple Icons has no generic lock logo, so this badge embeds a small white padlock SVG as a base64 data URI in the shields.io `logo` parameter. Copy the snippet exactly as shown.
