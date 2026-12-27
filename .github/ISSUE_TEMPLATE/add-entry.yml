@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Check the README first to make sure the project is not already listed. Projects that are discontinued can still be suggested. Mark them as 🔴 with a link to the source.
+        Check the README first to make sure the project is not already listed. This list is curated, not a place to advertise a new project: do not suggest your own project, and new entries need evidence that people already use them. See the submission policy in CONTRIBUTING.md. Projects that were once widely used and are now discontinued can still be suggested. Mark them as 🔴 with a link to the source.
   - type: input
     id: name
     attributes:
@@ -46,6 +46,20 @@ body:
     validations:
       required: true
   - type: textarea
+    id: adoption
+    attributes:
+      label: Who already uses it?
+      description: Link to evidence of real adoption, such as store installs or reviews, sustained downloads, independent reviews or mentions, or issues from real users. A few GitHub stars or a recent burst of commits is not enough.
+    validations:
+      required: true
+  - type: textarea
+    id: disclosures
+    attributes:
+      label: Automation, ToS risk, and installation
+      description: State any auto-claiming of channel points or drops, ad blocking, automated viewing or chat, proxies, or other ToS-relevant behaviour. Also state if installation is manual only (no store listing, sideloading, unpacked extension, unsigned build, manual updates). Write "None" only if neither applies.
+    validations:
+      required: true
+  - type: textarea
     id: evidence
     attributes:
       label: How you checked the status
@@ -60,4 +74,10 @@ body:
         - label: The project is public or publicly available, and I have linked it
           required: true
         - label: I checked that this is not already in the README
+          required: true
+        - label: This is not my own project, and I am not its author, maintainer, or contributor
+          required: true
+        - label: I linked evidence that people other than the author already use it
+          required: true
+        - label: I disclosed any ToS-relevant automation and any manual-only installation
           required: true

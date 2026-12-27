@@ -145,6 +145,8 @@ Archived, discontinued, and long-inactive projects are listed in [DISCONTINUED.m
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to add or update entries, statuses, and warnings.
 
+This list is curated, not a place to advertise a new project. Do not submit your own project: new entries need evidence that people already use them, and ToS-relevant automation and manual-only installation must be disclosed in the entry. See the submission policy in [CONTRIBUTING.md](CONTRIBUTING.md#submission-policy).
+
 ## Further comments
 
 - This list is **non-exhaustive** and statuses change quickly. Check the project's repo for the latest activity.

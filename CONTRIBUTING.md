@@ -9,6 +9,51 @@ Thanks for helping keep this list accurate. Please read this guide before openin
 - Discontinued or unfinished projects are welcome. Mark them 🔴 so people know they exist and why they are not recommended.
 - Do not add sites that only offer pre-modded APKs with no source, no maintainer, and no reports you can link to. If there are verified reports of malware or scams, add the entry with a ⛔ warning instead.
 
+## Submission policy
+
+This is a curated list, not a place to advertise a new project. A project is listed because people already use it and it is good enough to recommend, not because its author wants users.
+
+### No self-promotion
+
+- Do not submit a project you made, maintain, contribute to, or have a financial interest in. Maintainer submissions for a new entry will be closed.
+- If a project is genuinely widely used, an independent user can submit it. The maintainer can then help correct facts about an existing entry, update its status, or report a safety problem.
+- Do not ask friends, alt accounts, or your own community to submit or upvote a project for you. That is still self-promotion.
+- Stars, forks, and download counts bought, begged for, or produced by bots do not count as adoption.
+
+### Adoption and maturity
+
+A new entry needs evidence that people other than the author actually use the project. Link to that evidence in the pull request. Useful evidence includes:
+
+- a store listing with real installs, ratings, or reviews;
+- sustained downloads or active users over time, not one launch-day spike;
+- independent reviews, guides, or mentions by people who are not the author;
+- issues, pull requests, translations, or support questions from real users;
+- packaging by a store, distro, or other third party.
+
+No single number guarantees a listing. A few GitHub stars, a new repository, or a recent burst of commits is not enough on its own.
+
+The project also needs to be mature enough to recommend:
+
+- a public, usable release, not only source code or a demo;
+- clear install and usage instructions;
+- maintenance over time, with releases or fixes that respond to real use;
+- permissions and network services explained where they are broad or unusual.
+
+New, early, or little-used projects are normally not listed, even as 🔵. 🔵 is for a project with real adoption that is still in beta, not a way around this policy. Discontinued projects that were once widely used can still be listed as 🔴, because the list also records what existed.
+
+### Required disclosures
+
+Entries must state plainly, in the entry itself:
+
+- **ToS-relevant automation or workarounds:** auto-claiming channel points or drops, ad blocking or ad avoidance, automated viewing or chat, proxies, and anything else that may violate Twitch's Terms of Service. Mark it with ⛔ where there is a real account or ToS risk.
+- **Manual installation:** no store listing, sideloading, loading an unpacked browser extension, unsigned builds, or manual updates. Manual-only installation counts against maturity and is normally a reason not to list a little-used project.
+
+Hiding either of these, in the entry or in the pull request, is grounds for closing the pull request or removing the entry.
+
+### Review
+
+Listing is at the maintainers' discretion. A closed submission is not a judgement that a project is bad, only that it does not meet this policy yet. It can be submitted again by an independent user once there is real adoption to link to. Existing entries may be reviewed against this policy and removed if they no longer meet it, with safety warnings kept where people need to see them.
+
 ## Required fields
 
 Every entry needs these columns:
@@ -50,8 +95,10 @@ Every entry needs these columns:
 2. Keep each pull request to one entry or one status change.
 3. Put the entry in the right section and table. Check the existing sections first.
 4. In the pull request description, link to the project's repository or store page and say how you checked its status.
-5. Use a short title such as `Add <Name>`, `Update status: <Name>`, or `Add warning: <Name>`.
-6. Keep the wording neutral and factual.
+5. For a new entry, also link to the adoption evidence required by the submission policy above, and state that you are not the project's author, maintainer, or contributor.
+6. Disclose any ToS-relevant automation and any manual-only installation in both the entry and the pull request description.
+7. Use a short title such as `Add <Name>`, `Update status: <Name>`, or `Add warning: <Name>`.
+8. Keep the wording neutral and factual.
 
 ## Removing entries
 
